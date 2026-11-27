@@ -133,7 +133,7 @@ a { color: inherit; }
 .slider__thumbs img { width: 100%; height: 100%; object-fit: cover; }
 
 /* ---------- Team ---------- */
-.team { display: grid; gap: 24px; margin-top: 24px; }
+.team { display: grid; gap: 24px; max-width: 900px; margin: 24px auto 0; }
 .card { display: grid; grid-template-columns: 220px 1fr; gap: 28px; background: #fff; padding: 20px; border-radius: var(--radius); box-shadow: 0 4px 16px rgba(20,40,90,.1); font-style: italic; }
 .card:nth-child(even) { grid-template-columns: 1fr 220px; }
 .card:nth-child(even) .card__photo { order: 2; }
